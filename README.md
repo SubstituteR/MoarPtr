@@ -49,7 +49,7 @@ messagebox_ptr(first, second, third, fourth);
 Similar to `function_ptr` with support for hooking via trampoline hooks.
 ```cpp
 moar::trampoline_ptr<int(int,int)> add_two_ptr { 0x1234abcd };
-DetourAttach(add_two_ptr.mut(), &callback);
+DetourAttach(&add_two_ptr.mut(), &callback);
 
 
 // invokable via () operator
